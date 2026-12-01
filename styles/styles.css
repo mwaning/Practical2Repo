@@ -1,0 +1,23 @@
+#cardList {
+  display: flex;
+}
+
+#pokemonGrass {
+  width: 150px;
+  min-height: 150px;
+  background-color: green;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+#pokemonElectric {
+  width: 150px;
+  min-height: 150px;
+  background-color: yellow;
+  margin: 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}

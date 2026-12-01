@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Practical 2</title>
+
+    <link rel="stylesheet" href="styles/styles.css" />
+  </head>
+  <body>
+    <div id="top">
+      <p>Show Type</p>
+      <select id="selectType">
+        <option value="all">All</option>
+        <option value="electric">Electric</option>
+        <option value="grass">Grass</option>
+      </select>
+      <button id="packOpen">Open a Pack</button>
+      <button id="clearBinder">Clear Binder</button>
+    </div>
+    <div id="pullDiv">
+      <p id="pullText"></p>
+    </div>
+
+    <div id="allCards">
+      <h2>All Cards</h2>
+      <p id="showing"></p>
+      <div id="cardList"></div>
+    </div>
+
+    <div id="binder">
+      <h2>My Binder</h2>
+      <div id="binderList"></div>
+    </div>
+
+    <script src="app/app.js"></script>
+  </body>
+</html>
